@@ -490,7 +490,7 @@ h3 {
     color: #4D4D4D;
     font-weight: 700;
     font-style: normal;
-    font-size: 1.3em;
+    font-size: 1.2em;
     line-height: 1.3em;
 }
 
@@ -2535,7 +2535,7 @@ a.blog-author:hover {
 }
 
 .blog-subtitle {
-    font-weight: 700;
+    font-weight: 900;
     font-size: 24px;
     line-height: 32px;
 }
